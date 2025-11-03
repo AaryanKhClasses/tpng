@@ -6,7 +6,7 @@ namespace tpng {
     class Renderer {
         public: static void renderColorASCII(const vector<uint8_t>& data, int width, int height, double aspect = 0.5, int scale = 1) {
             int stepX = scale;
-            int stepY = max(1, int(1 / aspect));
+            int stepY = max(1, int(scale / aspect));
 
             for(int y = 0; y < height; y += stepY) {
                 for(int x = 0; x < width; x += stepX) {

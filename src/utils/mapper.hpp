@@ -19,7 +19,7 @@ namespace tpng {
 
         static vector<string> toASCII(const vector<uint8_t>& data, int width, int height, double aspect = 0.5, int scale = 1) {
             int stepX = scale;
-            int stepY = max(1, int(1 / aspect));
+            int stepY = max(1, int(scale / aspect));
             vector<string> lines;
             lines.reserve(height / stepY);
 
